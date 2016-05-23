@@ -15,7 +15,9 @@ I started with the Api work by asking a friendly classmates (mi222eh, Michael), 
 2016-05-23 9:00 
 
 This time i reach a conclusion that i cannot make the api out of thin air, put at least i know how to structure up 
-Artifact's function enough to understand the roles each function have. I have The RestFul pattern to help through this struggle.
+Artifact's function enough to understand the roles each function have. I have The RestFul-pattern to help through this struggle. I needed some inspiration so i picked one of my old project, which i have been using the pattern.In comparison is much easier to build up, because you don't need to find every key for every collection and the placement of artifact.
+
+my project :+1: https://github.com/jt222ic/Yatzee/blob/master/Yatzee/Yatzee/Model/DAL.cs
 
 
 
