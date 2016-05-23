@@ -10,14 +10,12 @@ I feel like I am stuck on a wall, where i have no clue to find or how to begin w
 
 2016-04-20 10:00 - 20:00
 
-I started with the Api work by asking a friendly classmates (mi222eh, Michael), how to accomplish the task, where i could at least get some grounds on how to build up my application. Some recommend to build API separately from the client, and some other said to mix up,reason is to debug the problem easily. I started to build an artifact class, where I store Artifact info, and important thing, then I created a Collection class(Folder class we could call it ), to handle the position or location of each artifact. My code will be inspired by Michael, so the code will somehow looks the same.  https://github.com/mi222eh/php-api
+I started with the Api work by asking a friendly classmates (mi222eh, Michael), how to accomplish the task, where i could at least get some grounds on how to build up my application. Some recommend to build API separately from the client, and some other said to mix up,reason is to debug the problem easily. I started to build an artifact class, where I store Artifact info, and important thing, then I created a Collection class(Folder class we could call it ), to handle the position or location of each artifact. Because of the time constraint I asked Michael to help me and the code is inspired by him, so the code will somehow looks the same.  https://github.com/mi222eh/php-api
 
 2016-05-23 9:00 
 
 This time i reach a conclusion that i cannot make the api out of thin air, put at least i know how to structure up 
-Artifact's function enough to understand the roles each function have. I have The RestFul-pattern to help through this struggle. I needed some inspiration so i picked one of my old project, which i have been using the pattern.In comparison is much easier to build up, because you don't need to find every key for every collection and the placement of artifact.
-
-my project :+1: https://github.com/jt222ic/Yatzee/blob/master/Yatzee/Yatzee/Model/DAL.cs
+Artifact's function enough to understand the roles each function have. I have The RestFul pattern to help through this struggle.
 
 
 
